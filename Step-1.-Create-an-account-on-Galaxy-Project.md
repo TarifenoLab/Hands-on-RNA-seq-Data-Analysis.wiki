@@ -4,4 +4,5 @@ In this course, we will analyze RNA sequencing data using public data on a web p
 
 2. Click on **“Login or Register”**
 
+![step1 1](https://user-images.githubusercontent.com/106590793/171186909-7276d56a-0ca8-4237-9c4b-3b8518753faa.png)
 
