@@ -21,7 +21,7 @@ In this course, we will analyze RNA sequencing data using public data on a web p
 
 # Step 2. Getting the public data 😄
 
-Wild-type Data
+## Wild-type Data
 
 **WT1_R1** https://usegalaxy.org/datasets/bbd44e69cb8906b59b48b4f8acc1afe6/display?to_ext=fastqsanger 
 
@@ -36,7 +36,7 @@ Wild-type Data
 **WT3_R2** https://usegalaxy.org/datasets/bbd44e69cb8906b58fb3d9efb1be923e/display?to_ext=fastqsanger
 
 
-Mutant Data
+##Mutant Data
 
 **MUT1_R1** https://usegalaxy.org/datasets/bbd44e69cb8906b5f83d87abc4a3b84c/display?to_ext=fastqsanger
 
