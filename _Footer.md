@@ -1,1 +1,3 @@
-![Picture4](https://user-images.githubusercontent.com/106590793/171189990-51743895-d9c5-4bd7-854b-4be5304583b8.jpg)
+
+![logo_fondo_blanco](https://user-images.githubusercontent.com/106590793/171190104-588bcb60-cd9b-4172-8838-229d9b3f8c40.jpg)
+
