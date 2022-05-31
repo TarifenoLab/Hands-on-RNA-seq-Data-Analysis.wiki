@@ -16,13 +16,16 @@ The course is divided into six modules as follows:
 
 * **Module 6:** Downstream analysis
 
+Click on the modules to explore them! 🔍
+
+
 # Course General Information
 
 In the Practical sections, we will apply the theory associated with the different modules. Our analysis pipeline will combine several open-source bioinformatics tools which are gold standards for RNA-seq analysis. The main goal of the practical sections is to get familiar with the use of the Galaxy platform for RNA-seq data, understand the rationale behind the algorithms and get a pipeline on your galaxy account that can be useful for future analysis.
 
 Analysis Pipeline
 
-To complete the modules just click on the link above
+
 
 
 
