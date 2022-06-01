@@ -1,2 +1,2 @@
-GEaRLab - University of Concepción
+Estefania Tarifeño-Saldivia - GEaRLab - University of Concepción
 
