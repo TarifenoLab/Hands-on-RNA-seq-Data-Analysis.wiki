@@ -21,6 +21,20 @@ In this course, we will analyze RNA sequencing data using public data on a web p
 
 # Step 2. Getting the public data 😄
 
+We will perform the analysis using one of our public data sets which I have already uploaded to Galaxy. You will have to import the files to your Galaxy history following the instructions below.
+
+## Origin of the data:
+These data were produced by the ZDDM Laboratory at GIGA-Ulg and it is part of the study "Pancreatic and intestinal endocrine cells in zebrafish share common transcriptomic signatures and regulatory programmes" (doi.org/10.1186/s12915-020-00840-1) 
+
+
+
+
+
+
+
+
+The links below will drive you to each file, you have to import to your 
+
 ## Wild-type Data
 
 **WT1_R1** https://usegalaxy.org/datasets/bbd44e69cb8906b59b48b4f8acc1afe6/display?to_ext=fastqsanger 
