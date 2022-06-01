@@ -2,19 +2,19 @@
 
 In this wiki, you will find the tutorials to perform the practical part of this course.
  
-The course is divided into six modules as follows:
+The course is divided into XXX practical sections as follows:
 
-* **Module 1:** Sequencing Technologies and Applications
+* **Section 0:** Sequencing Technologies and Applications
 
-* **Module 2:** Sequencing Formats
+* **Section 1:** Sequencing Formats
 
-* **Module 3:** Quality control and pre-processing 
+* **Section 2:** Quality control and pre-processing 
 
-* **Module 4:** Sequence mapping
+* **Section 3:** Sequence mapping
 
-* **Module 5:** Expression quantification and differential expression test
+* **Section 4:** Expression quantification and differential expression test
 
-* **Module 6:** Downstream analysis
+* **Section 5:** Downstream analysis
 
 Click on the modules to explore them! 🔍
 
