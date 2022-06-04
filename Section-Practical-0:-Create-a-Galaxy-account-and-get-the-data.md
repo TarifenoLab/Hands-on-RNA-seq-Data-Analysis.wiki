@@ -10,7 +10,7 @@ In this course, we will analyze RNA sequencing data using public data on a web p
 
 3. Click on “Register Here”
 
-![step1 2](https://user-images.githubusercontent.com/106590793/171188493-41b7e1d5-4183-48a1-b2c3-12e451785161.png)
+<img src=https://user-images.githubusercontent.com/106590793/171188493-41b7e1d5-4183-48a1-b2c3-12e451785161.png width="80%" height="80%">
 
 4. Complete the registration form and click on **"Create"**
 
@@ -47,48 +47,47 @@ The ZDDM Laboratory produced these data at GIGA-Ulg and it is part of the study 
 3. Now, we will upload the data using the links below. In other to get the files organized and easy to find for the next steps, you need to copy the link and write the file name. Press again **__Paste/Fetch data__** to add the next file. Once you have added the 12 files, click on the button **Start** to initiate the uploading.  
 
 
-![step0 3](https://user-images.githubusercontent.com/106590793/171997227-0abfdc60-12ec-429c-886e-e932c04a7ac9.png)
+<img scr=https://user-images.githubusercontent.com/106590793/171997227-0abfdc60-12ec-429c-886e-e932c04a7ac9.png width="70%" height="70%">
 
 ## Wild-type Data
 
-**WT1_R1** https://usegalaxy.org/datasets/bbd44e69cb8906b59b48b4f8acc1afe6/display?to_ext=fastqsanger 
+>**WT1_R1** https://usegalaxy.org/datasets/bbd44e69cb8906b59b48b4f8acc1afe6/display?to_ext=fastqsanger 
 
-**WT1_R2** https://usegalaxy.org/datasets/bbd44e69cb8906b56ffd26f53292268a/display?to_ext=fastqsanger
+>**WT1_R2** https://usegalaxy.org/datasets/bbd44e69cb8906b56ffd26f53292268a/display?to_ext=fastqsanger
 
-**WT2_R1** https://usegalaxy.org/datasets/bbd44e69cb8906b5dc135cfdc48d8089/display?to_ext=fastqsanger
+>**WT2_R1** https://usegalaxy.org/datasets/bbd44e69cb8906b5dc135cfdc48d8089/display?to_ext=fastqsanger
 
-**WT2_R2** https://usegalaxy.org/datasets/bbd44e69cb8906b56a8d627c4f6b68ab/display?to_ext=fastqsanger
+>**WT2_R2** https://usegalaxy.org/datasets/bbd44e69cb8906b56a8d627c4f6b68ab/display?to_ext=fastqsanger
 
-**WT3_R1** https://usegalaxy.org/datasets/bbd44e69cb8906b581858f854fe86cd5/display?to_ext=fastqsanger
+>**WT3_R1** https://usegalaxy.org/datasets/bbd44e69cb8906b581858f854fe86cd5/display?to_ext=fastqsanger
 
-**WT3_R2** https://usegalaxy.org/datasets/bbd44e69cb8906b58fb3d9efb1be923e/display?to_ext=fastqsanger
+>**WT3_R2** https://usegalaxy.org/datasets/bbd44e69cb8906b58fb3d9efb1be923e/display?to_ext=fastqsanger
 
 
 ## Mutant Data
 
-**MUT1_R1** https://usegalaxy.org/datasets/bbd44e69cb8906b5f83d87abc4a3b84c/display?to_ext=fastqsanger
+>**MUT1_R1** https://usegalaxy.org/datasets/bbd44e69cb8906b5f83d87abc4a3b84c/display?to_ext=fastqsanger
 
-**MUT1_R2** https://usegalaxy.org/datasets/bbd44e69cb8906b5a5f986baf67ac388/display?to_ext=fastqsanger
+>**MUT1_R2** https://usegalaxy.org/datasets/bbd44e69cb8906b5a5f986baf67ac388/display?to_ext=fastqsanger
 
-**MUT2_R1** https://usegalaxy.org/datasets/bbd44e69cb8906b5ff7f3c6c38ed670d/display?to_ext=fastqsanger
+>**MUT2_R1** https://usegalaxy.org/datasets/bbd44e69cb8906b5ff7f3c6c38ed670d/display?to_ext=fastqsanger
 
-**MUT2_R2** https://usegalaxy.org/datasets/bbd44e69cb8906b56c392c8d8434b417/display?to_ext=fastqsanger
+>**MUT2_R2** https://usegalaxy.org/datasets/bbd44e69cb8906b56c392c8d8434b417/display?to_ext=fastqsanger
 
-**MUT3_R1** https://usegalaxy.org/datasets/bbd44e69cb8906b59e7978168e44e2af/display?to_ext=fastqsanger
+>**MUT3_R1** https://usegalaxy.org/datasets/bbd44e69cb8906b59e7978168e44e2af/display?to_ext=fastqsanger
 
-**MUT3_R2** https://usegalaxy.org/datasets/bbd44e69cb8906b53ac2bb3768dccef1/display?to_ext=fastqsanger  
-
-
-
-
-
+>**MUT3_R2** https://usegalaxy.org/datasets/bbd44e69cb8906b53ac2bb3768dccef1/display?to_ext=fastqsanger  
+  
+\
+\
+\
 4. Once the uploading is complete, you will see the files on your history (right side of the screen) in green color.
 
 ![step0 4](https://user-images.githubusercontent.com/106590793/171997369-394d0e9e-1be0-4677-87af-1d7636bf5ecb.png)
 
 5. Finally, there are 3 icons on each item of your history that will allow you to visualize, modify and remove the Data or result. Additionally, if you click on the name of your Data or result it will display the most important information about it.
 
-![step0 5](https://user-images.githubusercontent.com/106590793/171998311-14f3760b-81a5-4941-95c9-cea941b646fb.png)
+<img src=https://user-images.githubusercontent.com/106590793/171998311-14f3760b-81a5-4941-95c9-cea941b646fb.png width="40%" height="40%">
 
 6. Now, we are ready to continue! 🤓 Let´s go to XXXX 
 
