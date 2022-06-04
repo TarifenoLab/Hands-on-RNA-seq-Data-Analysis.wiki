@@ -28,6 +28,7 @@ Step 2. We will **review the report** for one replicate of the <u>WT condition</
 
 <img src=https://user-images.githubusercontent.com/106590793/172006570-5382cd65-03a8-4821-846e-d3003ee7de35.png width="80%" height="80%">  
 
+
 * The report will score the quality either as a PASS (OK), WARNING (Maybe wrong, please check), or Fail (wrong).  Depending on the aspect evaluated, based on the report, we will decide about the pre-processing approach to remove bad quality data improving the performance of the further analysis. It is important to notice that this QC report is done for different NGS approaches, so, some of the aspects evaluated here might not be applicable or important for RNA-seq data. In this sense, we will focus on the following aspects:  
  
     * Basic Statistics  
@@ -40,7 +41,7 @@ Step 2. We will **review the report** for one replicate of the <u>WT condition</
     * Overrepresented sequences
     * Adapter Content  
 
-<img src=https://user-images.githubusercontent.com/106590793/172013531-03b22fef-d75f-413c-9895-70324426cbc6.png width="80%" height="80%"> 
+<img src=https://user-images.githubusercontent.com/106590793/172013531-03b22fef-d75f-413c-9895-70324426cbc6.png width="30%" height="30%"> 
 
 
 * To interpret your results, go back to the `FastQC` manual (shortCut: check the "Analysis Module" section)
@@ -56,7 +57,7 @@ Step 2. We will **review the report** for one replicate of the <u>WT condition</
 1. Makes Groups of 3 persons`
 2. Discuss with your group the 3 aspects that will be designed by the Professor
 3. You will have 15-20 minutes to elaborate a 3 slides presentation (one by aspect) <u>explaining the results</u> and <u>proposing the pre-processing approach</u>
-4. Add your slides to the collaborative ppt hoster here, this collaborative presentation will be used for the final discussion.  
+4. Add your slides to the collaborative ppt hoster [here](https://docs.google.com/presentation/d/1SPCjats9Cz0karByyBI8Qu5Z1TY5d1apuWvrJSX_mj0/edit?usp=sharing), this collaborative presentation will be used for the final discussion.  
 
 ***
 
@@ -67,4 +68,4 @@ Step 2. We will **review the report** for one replicate of the <u>WT condition</
 
 ## Pre-Processing Sequences
 
-
+In this step and just for simplicity, we will just focus on removing bad quality nucleotide and adaptors ddddd
