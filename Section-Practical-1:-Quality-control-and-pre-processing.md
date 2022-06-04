@@ -12,9 +12,17 @@ Step 1. To perform a quality check and get the quality report run `FastQC` as fo
 * Go to the Tools Menu (Left side of your screen) and select  
     * GENOMIC FILE MANIPULATION --> FASTQ Quality Control --> **FastQC** Read Quality reports  
 
-* Select the button **“multiple datasets”**, then click on **"browse"** and "select all the data sets" then press "OK". Doing this we will run the batch mode, which means that all files will be analyzed separately.  
+* Select the button **“multiple datasets”**, then click on **"browse"** and select all the data sets then press **"OK"**. By doing this, we will run the analysis on batch mode, which means that all files will be analyzed separately and give separate outputs.  
 
-* Scroll down leaving all other options as default and click on the button "Execute"  
+* Scroll down leaving all other options as default and click on the button **"Execute"**  
+
+* Calculating the QC report can take some minutes, the results will appear on your history.  
+
+* For each file, we will have two reports:  
+   * `RawData`: This is are the raw quality metrics. 
+   * `WebPage`: This is the report to visualize the metrics calculated on the RawData.  
+
+* We will review one report for __WT condition__ and one report for __MUT condition__. To do so, just click on the **"eye icon"**
 
 
 
