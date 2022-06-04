@@ -38,12 +38,19 @@ Step 2. We will **review the report** for one replicate of the <u>WT condition</
     * Sequence Length Distribution
     * Sequence Duplication Levels  
     * Overrepresented sequences
-    * Adapter Content
+    * Adapter Content  
+
+<img src=https://user-images.githubusercontent.com/106590793/172013531-03b22fef-d75f-413c-9895-70324426cbc6.png width="80%" height="80%"> 
+
 
 * To interpret your results, go back to the `FastQC` manual (shortCut: check the "Analysis Module" section)
 > [Link to FastQC manual](https://www.bioinformatics.babraham.ac.uk/projects/fastqc/Help/3%20Analysis%20Modules/)  
-
-
+<br />  
+ 
+<br />  
+ 
+***
+ 
 ### ACTIVITY Section 1: Analyzing QC reports and planning pre-processing approach
 <u>Instructions</u>
 1. Makes Groups of 3 persons`
@@ -51,9 +58,12 @@ Step 2. We will **review the report** for one replicate of the <u>WT condition</
 3. You will have 15-20 minutes to elaborate a 3 slides presentation (one by aspect) <u>explaining the results</u> and <u>proposing the pre-processing approach</u>
 4. Add your slides to the collaborative ppt hoster here, this collaborative presentation will be used for the final discussion.  
 
-\  
-\  
+***
 
+
+<br />   
+
+<br />   
 
 ## Pre-Processing Sequences
 
