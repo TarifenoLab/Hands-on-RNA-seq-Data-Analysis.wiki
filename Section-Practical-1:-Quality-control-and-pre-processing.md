@@ -22,8 +22,7 @@ Step 1. To perform a quality check and get the quality report run `FastQC` as fo
    * `RawData`: This is are the raw quality metrics. 
    * `WebPage`: This is the report to visualize the metrics calculated on the RawData.  
 
-* We will review one report for __WT condition__ and one report for __MUT condition__. To do so, just click on the **"eye icon"**
+* We will review one report for <u>WT condition</u>  and one report for <u>MUT condition</u>. To do so, just click on the **"Eye icon"**  
 
-
-
+<img src=https://user-images.githubusercontent.com/106590793/172006570-5382cd65-03a8-4821-846e-d3003ee7de35.png width="80%" height="80%">
 
