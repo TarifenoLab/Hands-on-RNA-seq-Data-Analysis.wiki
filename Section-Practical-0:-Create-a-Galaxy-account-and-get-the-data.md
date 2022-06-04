@@ -24,16 +24,30 @@ In this course, we will analyze RNA sequencing data using public data on a web p
 We will perform the analysis using one of our public data sets which I have already uploaded to Galaxy. You will have to import the files to your Galaxy history following the instructions below.
 
 ## Origin of the data:
-These data were produced by the ZDDM Laboratory at GIGA-Ulg and it is part of the study "Pancreatic and intestinal endocrine cells in zebrafish share common transcriptomic signatures and regulatory programmes" (doi.org/10.1186/s12915-020-00840-1) 
+The ZDDM Laboratory produced these data at GIGA-Ulg and it is part of the study "Pancreatic and intestinal endocrine cells in zebrafish share common transcriptomic signatures and regulatory programmes" (doi.org/10.1186/s12915-020-00840-1). In particular, we will use a subset of sequences to allow the analysis to run fast. 
+
+### Data Organization and Names  
+* The data is structured as followed:  
+    * Two conditions: Wild type and Pax6 Mut pancreatic cells (**WT** and **MUT**)  
+    * Each condition has 3 biological replicates
+    * The sequencing is **_Paired-end_**, then we will have __two files__ by replicate corresponding to the reads forward **(R1)** and the reads reverse **(R2)**
+    * So, we will have 12 files (2 conditions x 3 replicates x 2 files by replicate) 
 
 
+### Get the data to your Galaxy History
+
+1. To get the data, you have to go to the main page of Galaxy and click the option **"Upload Data"** (first option) on the tools menu located on the left side of the screen.  
+
+![step0 1](https://user-images.githubusercontent.com/106590793/171996393-1667c556-ec9e-444e-a3c2-ab992429ffc2.png)
+
+2. You will get the uploading menu (see picture below), you have to click the button **__Paste/Fetch data__** in which we will copy the following links. Make sure that you have selected the **__regular tab__**.  
+
+![step0 2](https://user-images.githubusercontent.com/106590793/171996634-40a1584c-1c48-4a64-9cb3-56a400ef8d06.png)  
+
+3. Now, we will upload the data using the links below. In other to get the files organized and easy to find for the next steps, you need to copy the link and write the file name. Press again **__Paste/Fetch data__** to add the next file. Once you have added the 12 files, click on the button **Start** to initiate the uploading.  
 
 
-
-
-
-
-The links below will drive you to each file, you have to import to your 
+![step0 3](https://user-images.githubusercontent.com/106590793/171997227-0abfdc60-12ec-429c-886e-e932c04a7ac9.png)
 
 ## Wild-type Data
 
@@ -65,6 +79,9 @@ The links below will drive you to each file, you have to import to your
 **MUT3_R2** https://usegalaxy.org/datasets/bbd44e69cb8906b53ac2bb3768dccef1/display?to_ext=fastqsanger
 
 
+4. Once the uploading is complete, you will see the files on your history (right side of the screen) in green color.
+
+![step0 4](https://user-images.githubusercontent.com/106590793/171997369-394d0e9e-1be0-4677-87af-1d7636bf5ecb.png)
 
 
 
