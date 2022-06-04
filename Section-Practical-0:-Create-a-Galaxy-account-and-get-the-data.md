@@ -83,5 +83,10 @@ The ZDDM Laboratory produced these data at GIGA-Ulg and it is part of the study 
 
 ![step0 4](https://user-images.githubusercontent.com/106590793/171997369-394d0e9e-1be0-4677-87af-1d7636bf5ecb.png)
 
+5. Finally, there are 3 icons on each item of your history that will allow you to visualize, modify and remove the Data or result. Additionally, if you click on the name of your Data or result it will display the most important information about it.
+
+![step0 5](https://user-images.githubusercontent.com/106590793/171998311-14f3760b-81a5-4941-95c9-cea941b646fb.png)
+
+6. Now, we are ready to continue! 🤓 Let´s go to XXXX 
 
 
