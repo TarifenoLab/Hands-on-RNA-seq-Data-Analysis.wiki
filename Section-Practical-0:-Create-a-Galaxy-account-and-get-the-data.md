@@ -76,7 +76,10 @@ The ZDDM Laboratory produced these data at GIGA-Ulg and it is part of the study 
 
 **MUT3_R1** https://usegalaxy.org/datasets/bbd44e69cb8906b59e7978168e44e2af/display?to_ext=fastqsanger
 
-**MUT3_R2** https://usegalaxy.org/datasets/bbd44e69cb8906b53ac2bb3768dccef1/display?to_ext=fastqsanger
+**MUT3_R2** https://usegalaxy.org/datasets/bbd44e69cb8906b53ac2bb3768dccef1/display?to_ext=fastqsanger  
+
+
+
 
 
 4. Once the uploading is complete, you will see the files on your history (right side of the screen) in green color.
