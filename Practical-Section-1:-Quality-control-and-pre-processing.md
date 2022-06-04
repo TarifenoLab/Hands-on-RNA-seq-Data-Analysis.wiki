@@ -41,14 +41,19 @@ Step 2. We will **review the report** for one replicate of the <u>WT condition</
     * Adapter Content
 
 * To interpret your results, go back to the `FastQC` manual (shortCut: check the "Analysis Module" section)
-> [Link to FastQC manual](https://www.bioinformatics.babraham.ac.uk/projects/fastqc/Help/3%20Analysis%20Modules/) 
+> [Link to FastQC manual](https://www.bioinformatics.babraham.ac.uk/projects/fastqc/Help/3%20Analysis%20Modules/)  
+
 
 ### ACTIVITY Section 1: Analyzing QC reports and planning pre-processing approach
 <u>Instructions</u>
-1. Makes Groups of 3 persons
+1. Makes Groups of 3 persons`
 2. Discuss with your group the 3 aspects that will be designed by the Professor
-3. You will have 15-20 minutes to elaborate a 3 slides presentation (one by aspect) <u>explaining the results</u> and <u>proposing the pre-processing approach</u>  
+3. You will have 15-20 minutes to elaborate a 3 slides presentation (one by aspect) <u>explaining the results</u> and <u>proposing the pre-processing approach</u>
 4. Add your slides to the collaborative ppt hoster here, this collaborative presentation will be used for the final discussion.  
+
+\  
+\  
+
 
 ## Pre-Processing Sequences
 
