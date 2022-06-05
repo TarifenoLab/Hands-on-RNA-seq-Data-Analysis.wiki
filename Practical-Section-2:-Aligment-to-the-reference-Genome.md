@@ -35,16 +35,24 @@ Programs that perform read **_spliced alignments_** (called spliced mappers/alig
     * Click the eye icon of **Summary Options**  
        * select **"yes"** to both options
 * Click on **Execute**  
+      
 
-
-
-
-
+![step2 2](https://user-images.githubusercontent.com/106590793/172071796-32425380-4ab3-4cf1-9b3c-89c9e14d35fe.png)  
+    
    
-
-  
-
-
+### HISAT2 Output  
+We will get 2 output files, one file with the mapped reads in **BAM format** and one file summarizing the mapping results.  
+At this point, your history will get a little bit messy because the output names are not really "friendly" ... like this one --> "HISAT2 on data 89, data 88, and data 96: aligned reads (BAM)" 😏😏  
+To organize your output and avoid to do mistakes in further analysis, we will modify the name of our mapping files. To do so, follow the instructions below:  
+* Find on your history the first HISAT2 BAM file ( e.i. HISAT2 on data 101, data 100, and data 96: aligned reads (BAM))
+* Make sure you know to which sample corresponds the data number (e.i. the data 101, data 100 correspond to WT1_R1 and WT1_R2)  
+* Click on the **"pencil icon"**  
+* On the first Box "Name" write HISAT2 and the name of the sample (e.i. "HISAT2_WT1")  
+* Do the same for the summary files  
+    
+    
+     
+<img src=https://user-images.githubusercontent.com/106590793/172072931-ae79ab88-b93c-4e06-95ea-ceb1cd99890c.png width="80%" height="80%">
 
 
 
