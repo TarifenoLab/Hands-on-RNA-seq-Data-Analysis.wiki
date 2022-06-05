@@ -8,7 +8,7 @@ In this analysis, we will use the programs `FastQC` and `Trimmomatic` the follow
 
 > [Link to Trimmomatics manual XD](http://www.usadellab.org/cms/uploads/supplementary/Trimmomatic/TrimmomaticManual_V0.32.pdf) _(ShortCut: Check first 4 pages)_  
 
-Step 1. To **perform a quality check** and **get the quality report** run `FastQC` as follows:
+### To **perform a quality check** and **get the quality report** run `FastQC` as follows:
 * Go to the Tools Menu (Left side of your screen) and select  
     * GENOMIC FILE MANIPULATION --> FASTQ Quality Control --> **FastQC** Read Quality reports  
 
@@ -68,4 +68,64 @@ Step 2. We will **review the report** for one replicate of the <u>WT condition</
 
 ## Pre-Processing Sequences
 
-In this step and just for simplicity, we will just focus on removing bad quality nucleotide and adaptors ddddd
+In this step, and just for simplicity, we will focus on removing bad quality nucleotides and look for only one pair of adaptors that we know is present on the libraries (due to the library preparation protocol).  
+
+🚨🚨🚨
+> However, it is important to notice that several quality parameters can affect the quality of your data and they must be assessed before the next step (the reads mapping). For example, searching and removing all present adapters, sequences that after pre-processing are too short, contaminant sequences, etc... Just keep in mind that in bioinformatics the rule "garbage in -- garbage out" really applies!! 
+
+🚨🚨🚨
+
+### Performing pre-processing with Trimmomatics  
+
+* Go to the Tools Menu (Left side of your screen) and select  
+    * GENOMIC FILE MANIPULATION --> FASTQ Quality Control --> **Trimmomatics**  
+* Set the following options  
+    * Single-end or paired-end reads?  
+        * **Paired-end (two separate input files)**  
+
+
+    * Input FASTQ file (R1/first of pair)  
+        * **Select the R1 of a sample (e.i. WT1_R1)**  
+    * Input FASTQ file (R2/second of pair)  
+        * **Select the R2 of a sample (e.i. WT1_R2)**  
+
+    > As you can see, the pre-processing analysis is performed by samples including both reads. This means that we will have to run the 6 jobs (one by 
+    samples).  
+
+* First, let's set the adapter clipping parameters. On our case, we will perform a custom clipping providing the sequences that we want to remove.  
+
+    * Perform initial ILLUMINACLIP step?  
+        * **Turn on the button to yes**  
+    * Select standard adapter sequences or provide custom?  
+        * **Custom**  
+    * Custom adapter sequences in fasta format  
+        * **Copy and paste the following sequences**   
+        `>Nextera Transposase Adapters 1`  
+        `TCGTCGGCAGCGTCAGATGTGTATAAGAGACAG`  
+        `>Nextera Transposase Adapters 2`  
+        `GTCTCGTGGGCTCGGAGATGTGTATAAGAGACAG`  
+
+        * Leave the following parameters associated with adapter clipping in default:  
+          Maximum mismatch count which will still allow a full match to be performed
+          How accurate the match between the two 'adapter ligated' reads must be for PE palindrome read alignment  
+          How accurate the match between any adapter etc. sequence must be against a read  
+          Minimum length of adapter that needs to be detected (PE specific/palindrome mode)  
+          Always keep both reads (PE specific/palindrome mode)?  
+
+
+* Now, we will select the trimming options to remove bad quality nucleotides  
+    * Select Trimmomatic operation to perform  
+        * **Sliding Window trimming (SLIDINGWINDOW)**  
+    * Number of bases to average across  
+        * **4**  
+    * Average quality required  
+        * **25**
+    * Run the pre-processing by clicking on **"Execute"**  
+  
+<img src=https://user-images.githubusercontent.com/106590793/172048846-80bfd242-7764-4991-8bb2-0411534edfdf.png width="80%" height="80%">   
+
+
+
+
+
+ 
