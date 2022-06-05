@@ -79,6 +79,10 @@ The ZDDM Laboratory produced these data at GIGA-Ulg and it is part of the study 
 >**MUT3_R2** https://usegalaxy.org/datasets/bbd44e69cb8906b53ac2bb3768dccef1/display?to_ext=fastqsanger  
   
 \
+Additionally, we will upload two files that we will use on the next sections:  
+>**Zebrafish_Genome https://usegalaxy.org/datasets/bbd44e69cb8906b5176d6ddf4983730f/display?to_ext=fasta
+>**Zebrafish_Annotation https://usegalaxy.org/datasets/bbd44e69cb8906b5cf0d676e02c3abfa/display?to_ext=gtf
+
 \
 \
 4. Once the uploading is complete, you will see the files on your history (right side of the screen) in green color.
