@@ -89,6 +89,6 @@ The ZDDM Laboratory produced these data at GIGA-Ulg and it is part of the study 
 
 <img src=https://user-images.githubusercontent.com/106590793/171998311-14f3760b-81a5-4941-95c9-cea941b646fb.png width="40%" height="40%">
 
-6. Now, we are ready to continue! 🤓 Let´s go to XXXX 
+6. Now, we are ready to continue with the next section! 🤓 
 
 
