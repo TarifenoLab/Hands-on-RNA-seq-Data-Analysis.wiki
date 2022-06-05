@@ -7,7 +7,9 @@ An important characteristic of the eukaryotic transcripts is that most of them a
 * Reads aligning mature exons - Those ones align perfectly to the reference genome (called non-spliced reads).  
 * Reads spanning splicing junctions - Those ones will align with "gaps" to the reference genome (called spliced reads).  
 
+![step2 1](https://user-images.githubusercontent.com/106590793/172069876-bde39bb3-bb7e-4058-a697-615e18b7cf2c.png)  
 
- 
-<img scr=https://user-images.githubusercontent.com/106590793/172069843-4725c6bd-5e6e-45da-9af3-ebac1f66129b.png >
+  
+Programs that perform read spliced alignments (called spliced mappers/aligners) have been developed in order to efficiently map to reference genome reads derivating from transcripts such as matures mRNAs.
+
 
