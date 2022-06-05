@@ -57,11 +57,29 @@ To organize your output and avoid to do mistakes in further analysis, we will mo
        
 ## Mapping Quality Control   
 
+As we did for the pre-processing, we will also do quality control for our mapping. This step is important as will help you to deeply explore your data. Indeed, we will check for features like:  
+* Any contamination not identified by the Fastq Q  
+* 3' Bias  
+* How sequencing coverage is related to transcript discovery  
+* PCR bias  
+
+### Exploring mapping statistics  
+* The mapping summary obtained by HISAT2 will provide information about alignment statistics such as overall alignment rate, the proportion of discordant and concordant pairs, and unique reads. The summary report looks like the one below...Did yours look the same? 👀  
+  
+![step2 4](https://user-images.githubusercontent.com/106590793/172075277-010ec51f-03dd-4a6b-b863-88c32572169b.png)  
+  
+  
+### Exploring  3' Bias  
+* This quality check will explore read coverage within the transcripts and plot the results scaling transcript length from 0 to 100. As we discussed in the theoretical section, 3' bias is often present in libraries prepared from degraded RNA.
+* To calculate follow the instructions below:  
+    * In the Tools menu (left side) search the program ***Body Coverage (BAM)**  
+         * **GENOMICS TOOLKITS** --> **RSeQC** --> ***Body Coverage (BAM)**  
+    * Run each sample separately, or combine mutiple samples into one plot  
+         * Combine mutiple samples into one plot
 
 
-<br />  
- 
-***
+
+  
  
 ### ACTIVITY 1 Section 2: Analyzing QC reports and planning pre-processing approach
 <u>Instructions</u>
@@ -71,6 +89,8 @@ To organize your output and avoid to do mistakes in further analysis, we will mo
 4. Add your slides to the collaborative ppt hoster [here](https://docs.google.com/presentation/d/1SPCjats9Cz0karByyBI8Qu5Z1TY5d1apuWvrJSX_mj0/edit?usp=sharing), this collaborative presentation will be used for the final discussion.  
 
 ***
+
+*
 
 
 <br />  
