@@ -82,6 +82,8 @@ The ZDDM Laboratory produced these data at GIGA-Ulg and it is part of the study 
 Additionally, we will upload two files that we will use on the next sections:  
 >**Zebrafish_Genome https://usegalaxy.org/datasets/bbd44e69cb8906b5176d6ddf4983730f/display?to_ext=fasta**  
 >**Zebrafish_Annotation https://usegalaxy.org/datasets/bbd44e69cb8906b5cf0d676e02c3abfa/display?to_ext=gtf**  
+>**Zebrafish_Annotation_bed https://usegalaxy.org/datasets/bbd44e69cb8906b5e26bf9236db9796c/display?to_ext=bed**  
+
 
 \
 \
