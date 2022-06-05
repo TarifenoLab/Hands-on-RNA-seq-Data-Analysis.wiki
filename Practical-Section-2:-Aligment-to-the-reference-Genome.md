@@ -52,7 +52,7 @@ To organize your output and avoid to do mistakes in further analysis, we will mo
     
     
      
-<img src=https://user-images.githubusercontent.com/106590793/172072931-ae79ab88-b93c-4e06-95ea-ceb1cd99890c.png width="80%" height="80%">
+<img src=https://user-images.githubusercontent.com/106590793/172072931-ae79ab88-b93c-4e06-95ea-ceb1cd99890c.png width="100%" height="100%">
 
 
 
