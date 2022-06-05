@@ -1,6 +1,7 @@
 [Introduction](https://github.com/TarifenoLab/Hands-on-RNA-seq-Data-Analysis/wiki)  
   * [Welcome to the "Hands-on RNA-seq Data Analysis" wiki!](https://github.com/TarifenoLab/Hands-on-RNA-seq-Data-Analysis/wiki#welcome-to-the-hands-on-rna-seq-data-analysis-wiki)  
   * [Course General Information](https://github.com/TarifenoLab/Hands-on-RNA-seq-Data-Analysis/wiki#course-general-information)  
+
 [Practical Section 0: Create a Galaxy account and get the data](https://github.com/TarifenoLab/Hands-on-RNA-seq-Data-Analysis/wiki/Practical-Section-0:-Create-a-Galaxy-account-and-get-the-data)  
   * [Step 1. Create an account on Galaxy Project 🗝️](https://github.com/TarifenoLab/Hands-on-RNA-seq-Data-Analysis/wiki/Section-Practical-0:-Create-a-Galaxy-account-and-get-the-data#step-1-create-an-account-on-galaxy-project-%EF%B8%8F)  
   * [Step 2. Getting the public data 😄](https://github.com/TarifenoLab/Hands-on-RNA-seq-Data-Analysis/wiki/Section-Practical-0:-Create-a-Galaxy-account-and-get-the-data#step-2-getting-the-public-data-)  
