@@ -136,9 +136,12 @@ Once the pre-processing is done, we need to evaluate if the quality of the seque
   
 * Here, I leave you an example of the before and after of the sample MUT1_R1 concerning the **"Per base sequence quality"**  
 
+<img src=https://user-images.githubusercontent.com/106590793/172066468-369b0e5d-1d4f-49b5-a317-172ba030f747.png width="80%" height="80%"> 
+
   
 * So, let´s check the quality of one MUT and WT sample (for R1 and R2)    
-                
+  
+              
                    
                    
 ***
@@ -150,7 +153,7 @@ Once the pre-processing is done, we need to evaluate if the quality of the seque
 ***        
 
 
-With the last results, we finish **Section 1: Quality control and pre-processing**. Now, we are ready to go with further analysis.
+With the last results, we finish **Section 1: Quality control and pre-processing** 💻💻
  
 
 
