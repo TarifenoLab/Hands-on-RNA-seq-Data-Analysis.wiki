@@ -137,14 +137,17 @@ Once the pre-processing is done, we need to evaluate if the quality of the seque
 * Here, I leave you an example of the before and after of the sample MUT1_R1 concerning the **"Per base sequence quality"**  
 
   
-   
-        
-
-
-
-
-
-* So, let´s check the quality of one MUT and WT sample (for R1 and R2)  
+* So, let´s check the quality of one MUT and WT sample (for R1 and R2)    
+                
+                   
+                   
+***
+ 
+### ACTIVITY 2 - Section 1: Analyzing QC reports pre-processed samples
+<u>Instructions</u>
+1. In Groups of 3 persons discussed the results obtained by the QC analysis 
+ 
+***        
 
 
 With the last results, we finish **Section 1: Quality control and pre-processing**. Now, we are ready to go with further analysis.
