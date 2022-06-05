@@ -130,7 +130,7 @@ Trimommatics will produce 4 outputs files as follow (example using sample MUT3_R
 The **"unpaired"** files contains reads that due to the preprocessing have lost their mates. This sequences will not be included on the further analysis, so, we will remove them from our history clicking the icon **"X"**. Depending on the load of the Galaxy server, it can takes some minutes to get all the results. In the meantime, we will perform the next step with the results you already got!   
 
 
-###Confirm success of pre-processing  
+### Confirm success of pre-processing  
 
 Once the pre-processing is done, we need to evaluate if the quality of the sequences has improved. To do so, we need to run again the program `FastQC`on the pre-processed samples.  
   
