@@ -68,10 +68,10 @@ Step 2. We will **review the report** for one replicate of the <u>WT condition</
 
 ## Pre-Processing Sequences
 
-In this step, and just for simplicity, we will focus on removing bad quality nucleotides and look for only one pair of adaptors that we know is present on the libraries (due to the library preparation protocol).  
+In this step, and just for simplicity, we will focus on removing bad quality nucleotides and search for adaptors that we know are present on the libraries (Nextera library preparation protocol).  
 
 🚨🚨🚨
-> However, it is important to notice that several quality parameters can affect the quality of your data and they must be assessed before the next step (the reads mapping). For example, searching and removing all present adapters, sequences that after pre-processing are too short, contaminant sequences, etc... Just keep in mind that in bioinformatics the rule "garbage in -- garbage out" really applies!! 
+> However, it is important to notice that several quality parameters can affect the quality of your data and they must be assessed before the next analysis step (the reads mapping). For example, any custom adapter, sequences that after pre-processing are too short, contaminant sequences, etc... Just keep in mind that in bioinformatics the rule "garbage in -- garbage out" really applies!! 
 
 🚨🚨🚨
 
@@ -97,14 +97,7 @@ In this step, and just for simplicity, we will focus on removing bad quality nuc
     * Perform initial ILLUMINACLIP step?  
         * **Turn on the button to yes**  
     * Select standard adapter sequences or provide custom?  
-        * **Custom**  
-    * Custom adapter sequences in fasta format  
-        * **Copy and paste the following sequences**   
-        `>Nextera Transposase Adapters 1`  
-        `TCGTCGGCAGCGTCAGATGTGTATAAGAGACAG`  
-        `>Nextera Transposase Adapters 2`  
-        `GTCTCGTGGGCTCGGAGATGTGTATAAGAGACAG`  
-
+        * **Nextera (paired-ended)**  
         * Leave the following parameters associated with adapter clipping in default:  
           Maximum mismatch count which will still allow a full match to be performed
           How accurate the match between the two 'adapter ligated' reads must be for PE palindrome read alignment  
@@ -122,8 +115,45 @@ In this step, and just for simplicity, we will focus on removing bad quality nuc
         * **25**
     * Run the pre-processing by clicking on **"Execute"**  
   
-<img src=https://user-images.githubusercontent.com/106590793/172048846-80bfd242-7764-4991-8bb2-0411534edfdf.png width="80%" height="80%">   
+<img src=https://user-images.githubusercontent.com/106590793/172048846-80bfd242-7764-4991-8bb2-0411534edfdf.png width="80%" height="80%">     
+     
+    
+   
+### Trimmomatics Outputs and Results
 
+Trimommatics will produce 4 outputs files as follow (example using sample MUT3_R1 and MUT3_R2):  
+* **Trimmomatic on MUT3_R1 (R1 paired)**  
+* **Trimmomatic on MUT3_R2 (R2 paired)**  
+* **Trimmomatic on MUT3_R1 (R1 unpaired)**  
+* **Trimmomatic on MUT3_R2 (R2 unpaired)**
+
+The **"unpaired"** files contains reads that due to the preprocessing have lost their mates. This sequences will not be included on the further analysis, so, we will remove them from our history clicking the icon **"X"**. Depending on the load of the Galaxy server, it can takes some minutes to get all the results. In the meantime, we will perform the next step with the results you already got!   
+
+
+###Confirm success of pre-processing  
+
+Once the pre-processing is done, we need to evaluate if the quality of the sequences has improved. To do so, we need to run again the program `FastQC`on the pre-processed samples.  
+  
+* Here, I leave you an example of the before and after of the sample MUT1_R1 concerning the **"Per base sequence quality"**  
+
+  
+   
+        
+
+
+
+
+
+* So, let´s check the quality of one MUT and WT sample (for R1 and R2)  
+
+
+With the last results, we finish **Section 1: Quality control and pre-processing**. Now, we are ready to go with further analysis.
+ 
+
+
+
+
+  
 
 
 
