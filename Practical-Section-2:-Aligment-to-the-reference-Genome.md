@@ -50,10 +50,28 @@ To organize your output and avoid to do mistakes in further analysis, we will mo
 * On the first Box "Name" write HISAT2 and the name of the sample (e.i. "HISAT2_WT1")  
 * Do the same for the summary files  
     
-    
+
      
 <img src=https://user-images.githubusercontent.com/106590793/172072931-ae79ab88-b93c-4e06-95ea-ceb1cd99890c.png width="100%" height="100%">
+  
+       
+## Mapping Quality Control   
 
 
 
+<br />  
+ 
+***
+ 
+### ACTIVITY 1 Section 2: Analyzing QC reports and planning pre-processing approach
+<u>Instructions</u>
+1. Makes Groups of 3 persons`
+2. Discuss with your group the 3 aspects that will be designed by the Professor
+3. You will have 15-20 minutes to elaborate a 3 slides presentation (one by aspect) <u>explaining the results</u> and <u>proposing the pre-processing approach</u>
+4. Add your slides to the collaborative ppt hoster [here](https://docs.google.com/presentation/d/1SPCjats9Cz0karByyBI8Qu5Z1TY5d1apuWvrJSX_mj0/edit?usp=sharing), this collaborative presentation will be used for the final discussion.  
+
+***
+
+
+<br />  
 
