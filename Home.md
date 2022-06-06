@@ -2,19 +2,17 @@
 
 In this wiki, you will find the tutorials to perform the practical part of this course.
  
-The course is divided into XXX practical sections as follows:
+The course is divided into 5 practical sections as follows:
 
-* **Section 0:** Sequencing Technologies and Applications
+* **Section 0:** [Create a Galaxy account and get the data](https://github.com/TarifenoLab/Hands-on-RNA-seq-Data-Analysis/wiki/Practical-Section-0:-Create-a-Galaxy-account-and-get-the-data)
 
-* **Section 1:** Sequencing Formats
+* **Section 1:** [Quality control and pre processing](https://github.com/TarifenoLab/Hands-on-RNA-seq-Data-Analysis/wiki/Practical-Section-1:-Quality-control-and-pre-processing)
 
-* **Section 2:** Quality control and pre-processing 
+* **Section 2:** [Aligment to the reference Genome](https://github.com/TarifenoLab/Hands-on-RNA-seq-Data-Analysis/wiki/Practical-Section-2:-Aligment-to-the-reference-Genome)
 
-* **Section 3:** Sequence mapping
+* **Section 3:** Expression estimation and differential expression test
 
-* **Section 4:** Expression quantification and differential expression test
-
-* **Section 5:** Downstream analysis
+* **Section 4:** Downstream analysis
 
 Click on the modules to explore them! 🔍
 
