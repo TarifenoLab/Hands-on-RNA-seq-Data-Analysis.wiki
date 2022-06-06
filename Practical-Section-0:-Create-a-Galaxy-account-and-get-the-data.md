@@ -44,7 +44,7 @@ The ZDDM Laboratory produced these data at GIGA-Ulg and it is part of the study 
 
 ![step0 2](https://user-images.githubusercontent.com/106590793/171996634-40a1584c-1c48-4a64-9cb3-56a400ef8d06.png)  
 
-3. Now, we will upload the data using the links below. In other to get the files organized and easy to find for the next steps, you need to copy the link and write the file name. Press again **__Paste/Fetch data__** to add the next file. Once you have added the 12 files, click on the button **Start** to initiate the uploading.  
+3. Now, we will upload the data using the links below. In order to get the files organized and easy to find for the next steps, you need to copy the link and write the file name. Press again **__Paste/Fetch data__** to add the next file. Once you have added the 12 files, click on the button **Start** to initiate the uploading.  
 
 
 <img scr=https://user-images.githubusercontent.com/106590793/171997227-0abfdc60-12ec-429c-886e-e932c04a7ac9.png width="70%" height="70%">
