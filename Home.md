@@ -21,7 +21,7 @@ Click on the modules to explore them! 🔍
 
 In the Practical sections, we will apply the theory associated with data analysis. Our pipeline will combine several open-source bioinformatics tools which are gold standards for RNA-seq analysis. The main goal of the practical sections is to get familiar with the use of the Galaxy platform for RNA-seq data, understand the rationale behind the different part of the analysis and get a pipeline on your galaxy account that can be useful for your future analysis.
 
-Analysis Pipeline
+
 
 
 
