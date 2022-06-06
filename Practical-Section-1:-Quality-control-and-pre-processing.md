@@ -54,7 +54,7 @@ Step 2. We will **review the report** for one replicate of the <u>WT condition</
  
 ### ACTIVITY Section 1: Analyzing QC reports and planning pre-processing approach
 <u>Instructions</u>
-1. Makes Groups of 3 persons`
+1. Makes Groups of 3 persons
 2. Discuss with your group the 3 aspects that will be designed by the Professor
 3. You will have 15-20 minutes to elaborate a 3 slides presentation (one by aspect) <u>explaining the results</u> and <u>proposing the pre-processing approach</u>
 4. Add your slides to the collaborative ppt hoster [here](https://docs.google.com/presentation/d/1SPCjats9Cz0karByyBI8Qu5Z1TY5d1apuWvrJSX_mj0/edit?usp=sharing), this collaborative presentation will be used for the final discussion.  
