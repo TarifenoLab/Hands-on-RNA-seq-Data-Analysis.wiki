@@ -143,3 +143,7 @@ As we did for the pre-processing, we will also do quality control for our mappin
 
 <br />  
 
+> Bonus: How to visualize mapped reads with IGV   
+
+
+Well, so far so good! You are a beginner in RNA-seq data analysis...let´s move further!
