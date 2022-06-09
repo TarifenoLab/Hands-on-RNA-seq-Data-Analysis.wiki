@@ -104,7 +104,7 @@ As we did for the pre-processing, we will also do quality control for our mappin
 * Sequencing depth directly influences transcript/splicing discovery, as low expressed isoforms might not be covered if our libraries were not sequenced with enough deepness. In general, for a determined tissue, the number of expressed genes and isoforms is fixed. Then, subsampling sequencing of a well-sequenced sample should not affect the junction discovery. This module of RSeQC checks for junction saturation by re-sampling the mapped reads and then compares splice junctions detection among them.  
 
 * To calculate follow the instructions below:  
-    * In the Tools menu (left side) search the program ***Body Coverage (BAM)**  
+    * In the Tools menu (left side) search the program ***Junction Saturation**  
          * **GENOMICS TOOLKITS** --> **RSeQC** --> ***Junction Saturation**  
     * Input .bam file(s)  (It will run in batch mode)
          * HISAT2_WT1  
