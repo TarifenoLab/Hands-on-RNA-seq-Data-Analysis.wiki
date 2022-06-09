@@ -129,6 +129,9 @@ Trimommatics will produce 4 outputs files as follow (example using sample MUT3_R
 
 The **"unpaired"** files contains reads that due to the preprocessing have lost their mates. This sequences will not be included on the further analysis, so, we will remove them from our history clicking the icon **"X"**. Depending on the load of the Galaxy server, it can takes some minutes to get all the results. In the meantime, we will perform the next step with the results you already got!   
 
+> FastQC MUT1_R1 https://usegalaxy.org/datasets/bbd44e69cb8906b520a348f58af237dd/display?to_ext=fastqsanger  
+> FastQC MUT1_R2 https://usegalaxy.org/datasets/bbd44e69cb8906b5b079ae7dae41c013/display?to_ext=fastqsanger  
+
 
 ### Confirm success of pre-processing  
 
