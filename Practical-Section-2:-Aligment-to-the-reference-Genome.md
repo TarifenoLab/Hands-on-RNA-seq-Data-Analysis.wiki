@@ -1,4 +1,4 @@
-In the RNA-seq analysis, it is fundamental to know from which gene is coming to every sequence of our data. To enlighten this question, we will perform the Alignment of our reads to the zebrafish reference genome.  
+In the RNA-seq analysis, it is fundamental to identify the origin of every sequence. To enlighten this question, we will perform the Alignment of our reads to the zebrafish reference genome.  
 
 ## Spliced mapping  
 
