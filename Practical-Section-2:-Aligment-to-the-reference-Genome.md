@@ -95,7 +95,7 @@ As we did for the pre-processing, we will also do quality control for our mappin
 * To visualize the results click on the "eye icon" of the "curves" file  
    
 
-<img src=https://user-images.githubusercontent.com/106590793/172822773-09af8612-20c9-4179-8abd-e7471ba1bc0e.png width="100%" height="100%">
+<img src=https://user-images.githubusercontent.com/106590793/172822773-09af8612-20c9-4179-8abd-e7471ba1bc0e.png width="50%" height="50%">
 
 
 * Based on the plots, ¿What can we conclude about the data?
