@@ -99,6 +99,7 @@ To do so, we will use the Hub tool called BioMart, which allows crossing differe
 <img src=https://user-images.githubusercontent.com/106590793/173195721-ee355be8-caa7-4f29-84d0-6eb01bd56696.png width="80%" height="80%">  
   
   
+  
 * Based on the column Log2FC sort genes from largest to Smallest  
 * Copy the positive and Paste it into a new sheet called Upregulated  
 * Do the same for the negative values, this time the new sheet is called Downregulated  
