@@ -96,14 +96,16 @@ Last but not least, we need to define the condition used to perform the comparis
 ## DE Outputs  
 
 According to the set parameters, we will get 5 outputs:
-1. result file  
-2. DESeq2 plots   
-3. Size Factors   
-4. Normalized counts file   
-5. VST-Normalized counts   
+1. **Result file**  
+2. **DESeq2 plots**   
+3. Size Factors   (the normalization factors)
+4. **Normalized counts file**   
+5. VST-Normalized counts   (data transformation to plot global data)  
  
-# Result File  
-This file is a Tab-separated table including the following parameters    
+  
+
+## Result File  
+This file is a Tab-separated table including the following parameters, which are the result of the statistical test. Here, you will find the differentially expressed genes. As we used the annotation coming from Ensembl genome browser, the gene ID are on the Ensembl Stable Gene ID format. 
  
 <img src=https://user-images.githubusercontent.com/106590793/173184166-95fdad9f-9daf-40fa-b8c5-ffbba885bd93.png width="80%" height="80%">  
   
@@ -114,6 +116,27 @@ Column explanation here:
 <img src=https://user-images.githubusercontent.com/106590793/173184217-cbc99e6e-dcc8-48fe-ac8c-cb178c9b4ce2.png width="100%" height="100%">  
 
 
+## Normalized count file  
+ 
+The normalized counts will help to compare the expression between conditions. It is very useful to incorporate these values to the result table, so we can see the expression along with the significance of the DE test.
+
+<img src=https://user-images.githubusercontent.com/106590793/173185007-180cfdbf-b5db-4a05-9ace-32a17af1a023.png width="80%" height="80%">  
+  
+  
+## DESeq2 plots  
+
+In this pdf file, you will find several plots telling about QC of the data and results. We will focus on, PCA and Heatmap describing similarities among replicates and samples. Then, we will focus on the MA plot 🤓🤓  
+  
+   
+### Evaluating similarity and reproducibility  
+* Principal component Analysis (PCA): PCA is visualized 2-Dimension plots in order to evaluate similarity levels among the samples. Each point corresponds to one sample; the closer the points are the more similar the samples will be. We expect to have replicates clustering together (meaning replicates are similar), and conditions should separate on the Principal component 1 (PCA1) which always explains the most variability (this means that: if conditions cluster away on the PCA1, then the most variability on your data is due to the treatment applied).  
+
+
+<img src=https://user-images.githubusercontent.com/106590793/173185408-a36a3aa1-ab5f-4777-a1dd-fe38097f4934.png width="80%" height="80%">   
+
+
+
+  
 
 
 
