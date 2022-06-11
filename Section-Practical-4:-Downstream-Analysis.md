@@ -112,7 +112,8 @@ To do so, we will use the Hub tool called BioMart, which allows crossing differe
 # Gene Enrichment Analysis  
 
   
-  
+* Upload a table that has the ZFIN
+
 
 
 
