@@ -1,10 +1,13 @@
-Once we have the mapping done using `Hisat2`, the next steps are to estimate expression, normalization, and run the differential expression analysis. During this section, we will perform the abovementioned analysis with the objective to identify genes that are regulated on the Pax6b mutant pancreatic cells.  
+Once we have the mapping done using `Hisat2`, the next steps are to estimate expression, normalization, and run the differential expression analysis. During this section, we will perform the abovementioned analysis to identify genes regulated on the Pax6b mutant pancreatic cells.  To do so, we will implement an approach that allows us to count the number of mapped reads by gene (`htseq-count`). Then, with the count files and using `DESeq2` we will normalize the expression and perform a statistical test to identify differential expression.
   
 # Step 1. Estimate expression per-gene  
-In simple words, in this analysis, we will count the number of reads aligning to each gene without keeping track of isoform expression. To do so, we will use the bioinformatics tool `htseq-count`  
+In order to compare gene abundance between two conditions, first, we need to quantify expression using `htseq-count`. In our case, we will use the alignment files created by the HISAT2 (you must have, one BAM file by replicate...6 files in total).   
+
   
-## Preparing the BAM files for expression estimation
-    * Go to **GENOMIC FILE MANIPULATION** -->  **SAM/BAM** --> **Samtools sort**   
+## Preparing the BAM files for expression estimation  
+Before starting the analysis, we need to sort the Alignment files (by coordinates) using `Samtools`. Sort Bam files are required for  
+  
+* Go to **GENOMIC FILE MANIPULATION** -->  **SAM/BAM** --> **Samtools sort**   
     * Running parameters:  
         * BAM File --> **Multiple Datasets** --> Select all the BAM files  
         * Primary sort key --> **coordinate**
@@ -12,15 +15,19 @@ In simple words, in this analysis, we will count the number of reads aligning to
         * Click on execute   
 
 <img src=https://user-images.githubusercontent.com/106590793/173156157-d49b17d6-8217-40c2-ae69-daba94dbe5c1.png width="80%" height="80%">   
-   
-    * You will get one output (sorted BAM) by BAM file
-
-    **REMEMBER TO CHANGE THE NAME OF THE OUTPUT TO SOMETHING LIKE HISAT2_MUT1_sorted**  
-   
-   
   
-## Running `htseq-count`  
-    * Go to **RNA-Seq** --> **htseq-count**  
+  
+  
+* You will get one output (sorted BAM) by BAM file
+
+**REMEMBER TO CHANGE THE NAME OF THE OUTPUT TO SOMETHING LIKE HISAT2_MUT1_sorted**  
+   
+ 
+  
+## Running `htseq-count` 
+At this point, we need to perform _one count by BAM file_, however, we you can run all of them at once using batch mode.
+  
+* Go to **RNA-Seq** --> **htseq-count**  
     * Set the following parameters:  
         * Aligned SAM/BAM File: **Select all sorted bam** it will runs on batch mode
         * GFF File: Select the zebrafish annotation in GTF file "Zebrafish_Annotation"  
@@ -36,8 +43,14 @@ In simple words, in this analysis, we will count the number of reads aligning to
 <img src=https://user-images.githubusercontent.com/106590793/173159276-0c4e05c0-e9d3-425c-b60b-d80284cd3ca2.png width="80%" height="80%">  
   
 
-# Step 1. Perform normalization and Differential Gene expression with `DESeq2`  
-
+# Step 2. Perform normalization and Differential Gene expression with `DESeq2`  
+We have estimated per-gene expression based on the read count, so now, we can perform statistical analysis to identify modulated genes due to Pax
+b mutation.  
+`DESeq2` is a gold software (open source...of course) that applies a normalization called **"size factor"**. In brief, this normalization works as follow:  
+  
+  
+      
+ 
  * Go to **RNA-Seq** --> **DESeq2**  
     * Set the following parameters:   
         * **Select dataset per level**  
@@ -74,12 +87,14 @@ In simple words, in this analysis, we will count the number of reads aligning to
    
    
 ## DE Outputs  
+
 According to the set parameters, we will get 5 outputs:
 1. result file  
 2. DESeq2 plots   
 3. Size Factors   
 4. Normalized counts file   
 5. VST-Normalized counts   
+ 
 
 
 
