@@ -46,9 +46,13 @@ At this point, we need to perform _one count by BAM file_, however, we you can r
 # Step 2. Perform normalization and Differential Gene expression with `DESeq2`  
 We have estimated per-gene expression based on the read count, so now, we can perform statistical analysis to identify modulated genes due to Pax
 b mutation.  
-`DESeq2` is a gold software (open source...of course) that applies a normalization called **"size factor"**. In brief, this normalization works as follow:  
+`DESeq2` is a gold software (open source...of course) that applies a normalization called **"size factor"**. In brief, this normalization works as follows:  
+1. Calculates geometric mean of read count among the samples  
+2. Divide read count by geometric mean  
+3. Mean of calculated values in point 2 correspond to the size factor.
+**As the method of size factor, The _'poscounts'_ estimator deals with a gene with some zeros, by calculating a modified geometric mean by taking the n-th root of the product of the non-zero counts.**  
   
-  
+Last but not least, we need to define the condition used to perform the comparisons. This parameter is set in the Factor section, more precisely in **"1: Factor"** the sample in "factor level 1" will be the reference for comparison. In our case, we want to compare expression in relation to the MUT samples. This will be equivalent to say --> MUT Expression/ WT expression (as WT is the control).
       
  
  * Go to **RNA-Seq** --> **DESeq2**  
@@ -56,17 +60,16 @@ b mutation.
         * **Select dataset per level**  
         * Factor:  
            * 1:Factor
-              * Specify a factor name: **MUT**   
-              * Factor level  
-                  * 1: Factor Level  
-                  - Specify a factor level, typical values could be 'tumor', 'normal', 'treated' or 'control' --> **WT**  
-                  - Count files: Select all 3 replicates for WT condition  
-           * 2:Factor
-              * Specify a factor name: **MUT**   
+              * Specify a factor name: **Pax6b_Mutant**   
               * Factor level  
                   * 1: Factor Level  
                   - Specify a factor level, typical values could be 'tumor', 'normal', 'treated' or 'control' --> **MUT**  
-                  - Count files: Select all 3 replicates for MUT condition   
+                  - Count files: Select all 3 replicates for MUT condition  
+  
+                  * 2: Factor Level  
+                  - Specify a factor level, typical values could be 'tumor', 'normal', 'treated' or 'control' --> **WT**  
+                  - Count files: Select all 3 replicates for WT condition   
+  
          * (Optional) provide a tabular file with additional batch factors to include in the model --> **Nothing Selected**  
          * Files have header? --> **Yes**  
          * Choice of Input data --> **Count data** 
@@ -74,7 +77,7 @@ b mutation.
                * Method for estimateSizeFactors: **postcounts**  
                * Fit type: **parametric**  
                * Turn off outliers replacement (only affects with >6 replicates): **NO**  
-               * Turn off outliers filtering (only affects with >2 replicates): **YES**  
+               * Turn off outliers filtering (only affects with >2 replicates): **YES**  (will take out highly expressed genes, link insulin)
                * Turn off independent filtering: **NO**
           * Advanced Options --> "Output potions"  
                * Output SelectorClick the boxes:
@@ -82,7 +85,7 @@ b mutation.
                    Output sample size factors  
                    Output normalised counts  
                    Output VST normalized table  
-          * Alpha value for MA-plot: 0.05
+          * Alpha value for MA-plot: **0.05** (p-value considered as significant, then, we will assume 5 false positive in 100...don't worry because this value is adjusted by the FDR 💃💃💃)
     * Click Execute   
    
    
