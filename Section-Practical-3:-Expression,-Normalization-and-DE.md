@@ -129,16 +129,29 @@ In this pdf file, you will find several plots telling about QC of the data and r
   
    
 ### Evaluating similarity and reproducibility  
-* Principal component Analysis (PCA): PCA is visualized 2-Dimension plots in order to evaluate similarity levels among the samples. Each point corresponds to one sample; the closer the points are the more similar the samples will be. We expect to have replicates clustering together (meaning replicates are similar), and conditions should separate on the Principal component 1 (PCA1) which always explains the most variability (this means that: if conditions cluster away on the PCA1, then the most variability on your data is due to the treatment applied).  
+* **Principal component Analysis (PCA)**: PCA is visualized 2-Dimension plots in order to evaluate similarity levels among the samples. Each point corresponds to one sample; the closer the points are the more similar the samples will be. We expect to have replicates clustering together (meaning replicates are similar), and conditions should separate on the Principal component 1 (PCA1) which always explains the most variability (this means that: if conditions cluster away on the PCA1, then the most variability on your data is due to the treatment applied).  
 
 
 <img src=https://user-images.githubusercontent.com/106590793/173185408-a36a3aa1-ab5f-4777-a1dd-fe38097f4934.png width="80%" height="80%">   
 
 
 
+Interpretation: Both conditions cluster separately on the PCA1 and this parameter explains 76% variance among samples. Then, the treatment (here Pax6b mutation) is responsible for the most variance identified in the samples).   
+
+* **HeatMap**: Display the sample distance of the sample, it is a complementary result to the PCA. Here, we will observe which samples are more similar. The data is transformed into a z-score in which (and according to the legend), dark blue corresponds to 0 distance (identical) and light blue corresponds to highly distant (very different samples).  
+ 
+
+<img src=https://user-images.githubusercontent.com/106590793/173185773-95e0a543-0baf-4dbf-94c4-d6dbe57ce55e.png width="80%" height="80%">  
+  
   
 
-
+Interpretation: As we saw on PCA, replicates by a condition are very similar and distant from the other condition. We can also see, that among the replicates there are some samples more similar than others. The overall result supports the conclusions made by the PCA plot, which means that replicates are reproducible.  
+   
+   
+### Visualizing Differential expression test  
+   
+To have a global idea about gene modulation, we can perform a MA-plot. By doing so, we will visualize expression change (Log2FC or M) and average expression among samples (**A** from M**A**-plot)
+  
 
 
          
