@@ -87,6 +87,11 @@ Last but not least, we need to define the condition used to perform the comparis
                    Output VST normalized table  
           * Alpha value for MA-plot: **0.05** (p-value considered as significant, then, we will assume 5 false positive in 100...don't worry because this value is adjusted by the FDR 💃💃💃)
     * Click Execute   
+  
+  
+  
+<img src=https://user-images.githubusercontent.com/106590793/173183849-def54d44-03aa-4625-8458-4cfa949b4cc4.png width="80%" height="80%">  
+
    
    
 ## DE Outputs  
