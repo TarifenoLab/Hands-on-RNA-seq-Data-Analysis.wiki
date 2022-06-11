@@ -10,7 +10,7 @@ The course is divided into 5 practical sections as follows:
 
 * **Section 2:** [Aligment to the reference Genome](https://github.com/TarifenoLab/Hands-on-RNA-seq-Data-Analysis/wiki/Practical-Section-2:-Aligment-to-the-reference-Genome)
 
-* **Section 3:** Expression estimation and differential expression test
+* **Section 3:** [Expression estimation and differential expression](https://github.com/TarifenoLab/Hands-on-RNA-seq-Data-Analysis/wiki/Section-Practical-3:-Expression,-Normalization-and-DE)
 
 * **Section 4:** Downstream analysis
 
