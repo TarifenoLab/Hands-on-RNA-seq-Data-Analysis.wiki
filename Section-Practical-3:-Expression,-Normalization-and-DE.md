@@ -87,8 +87,7 @@ Last but not least, we need to define the condition used to perform the comparis
                    Output VST normalized table  
           * Alpha value for MA-plot: **0.05** (p-value considered as significant, then, we will assume 5 false positive in 100...don't worry because this value is adjusted by the FDR 💃💃💃)
     * Click Execute   
-  
-  
+   
   
 <img src=https://user-images.githubusercontent.com/106590793/173183849-def54d44-03aa-4625-8458-4cfa949b4cc4.png width="80%" height="80%">  
 
@@ -103,13 +102,17 @@ According to the set parameters, we will get 5 outputs:
 4. Normalized counts file   
 5. VST-Normalized counts   
  
-
-
-
-
-   
-     
+# Result File  
+This file is a Tab-separated table including the following parameters    
+ 
+<img src=https://user-images.githubusercontent.com/106590793/173184166-95fdad9f-9daf-40fa-b8c5-ffbba885bd93.png width="80%" height="80%">  
+  
+  
+Column explanation here:  
+  
     
+<img src=https://user-images.githubusercontent.com/106590793/173184217-cbc99e6e-dcc8-48fe-ac8c-cb178c9b4ce2.png width="100%" height="100%">  
+
 
 
 
