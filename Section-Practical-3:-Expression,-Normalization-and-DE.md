@@ -153,7 +153,7 @@ Interpretation: As we saw on PCA, replicates by a condition are very similar and
 To have a global idea about gene modulation, we can perform a MA-plot. By doing so, we will visualize expression change (Log2FC or M) and average expression among samples (**A** from M**A**-plot). Significantly modulated genes will be colored blue according to the alpha threshold set during DESEq2 running (p-adj value 0.05).  
    
   
-<img src=https://user-images.githubusercontent.com/106590793/173186262-2ae5f719-430a-4f8c-ae90-9dac576854cc.png width="80%" height="80%">   
+<img src=https://user-images.githubusercontent.com/106590793/173186262-2ae5f719-430a-4f8c-ae90-9dac576854cc.png width="80%" height="80%"> 
 
 
 
