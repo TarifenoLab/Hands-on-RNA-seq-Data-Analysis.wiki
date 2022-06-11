@@ -70,10 +70,55 @@ To do so, we will use the Hub tool called BioMart, which allows crossing differe
         * Adavanced... --> Advanced Text Import Settings 
             * Decimal Separator -->  . (change for a dot)  
             * Thousands separator --> , (change for a comma) --> OK --> Finish
-* With this the decimal will be imported correctly
+* With this the decimal will be imported correctly  
 
- 
+<img src=https://user-images.githubusercontent.com/106590793/173195302-4a686d8e-f725-4ccf-95bb-90a114211e1b.png width="80%" height="80%">  
+  
+  
+* Remove C and J columns in the excel file
+* Add a header line following:
+    * Column A --> Ensembl ID  
+    * Column B --> Gene Name  
+    * Column C --> Base mean  
+    * Column D --> Log2FC  
+    * Column E --> StdErr  
+    * Column F --> Wald-Stats  
+    * Column G --> P-values  
+    * Column H --> P-adj  
+    * Column I --> WT1  
+    * Column J --> WT2  
+    * Column K --> WT3  
+    * Column L --> MUT1  
+    * Column M --> MUT2  
+    * Column N --> MUT3  
+  
+* Save the table as excel file  
+  
+  
 
+<img src=https://user-images.githubusercontent.com/106590793/173195721-ee355be8-caa7-4f29-84d0-6eb01bd56696.png width="80%" height="80%">  
+  
+  
+* Based on the column Log2FC sort genes from largest to Smallest  
+* Copy the positive and Paste it into a new sheet called Upregulated  
+* Do the same for the negative values, this time the new sheet is called Downregulated  
+**Now you have divided your DE genes by Up and Downregulated**  
+
+> How many Up-regulated genes do we have?  
+> How many Down-regulated genes do we have?  
+> Identify the Top 10 Upregulated and Downregulated genes  
+
+
+# Gene Enrichment Analysis  
+
+  
+  
+
+
+
+
+
+    
 
 
 
