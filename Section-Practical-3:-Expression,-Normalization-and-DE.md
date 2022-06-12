@@ -45,6 +45,10 @@ At this point, we need to perform _one count by BAM file_, however, we you can r
   
 <img src=https://user-images.githubusercontent.com/106590793/173159276-0c4e05c0-e9d3-425c-b60b-d80284cd3ca2.png width="80%" height="80%">  
   
+  
+> Why did you select Mode: **Union** ??  
+  
+
 
 # Step 2. Perform normalization and Differential Gene expression with `DESeq2`  
 We have estimated per-gene expression based on the read count, so now, we can perform statistical analysis to identify modulated genes due to Pax
