@@ -12,7 +12,7 @@ The course is divided into 5 practical sections as follows:
 
 * **Section 3:** [Expression estimation and differential expression](https://github.com/TarifenoLab/Hands-on-RNA-seq-Data-Analysis/wiki/Section-Practical-3:-Expression,-Normalization-and-DE)
 
-* **Section 4:** Downstream analysis
+* **Section 4:** [Downstream Analysis](https://github.com/TarifenoLab/Hands-on-RNA-seq-Data-Analysis/wiki/Section-Practical-4:-Downstream-Analysis)
 
 Click on the modules to explore them! 🔍
 
