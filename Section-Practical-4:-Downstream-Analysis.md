@@ -107,7 +107,12 @@ To do so, we will use the Hub tool called BioMart, which allows crossing differe
 
 > How many Up-regulated genes do we have?  
 > How many Down-regulated genes do we have?  
-> Identify the Top 10 Upregulated and Downregulated genes  
+> Identify the Top 10 Upregulated and Downregulated genes
+
+## GO analysis of the top 10 genes regulated  
+  
+
+
 
 
 # Gene Enrichment Analysis  
