@@ -2,6 +2,9 @@ Once we have the mapping done using `Hisat2`, the next steps are to estimate exp
   
 # Step 1. Estimate expression per-gene  
 In order to compare gene abundance between two conditions, first, we need to quantify expression using `htseq-count`. In our case, we will use the alignment files created by the HISAT2 (you must have, one BAM file by replicate...6 files in total).   
+  
+> Before start review the documentation of htseq-count here: https://htseq.readthedocs.io/en/release_0.11.1/count.html  
+  
 
   
 ## Preparing the BAM files for expression estimation  
