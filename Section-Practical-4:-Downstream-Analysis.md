@@ -173,18 +173,18 @@ To run GSEA analysis, you will need to prepare the input data according to the r
 * We will provide a list will **all the expressed genes** and log2FC ranked in descending order.  
 > We use all genes expressed instead of the DE because GSEA chacks if the genes in the gene set accumulate on either side of the ranked list, meaning that they tend to be globally more up or downregulated in your data (for more information look at https://www.biostars.org/p/429563/).   
   
-    * Upload to your history the list of ranked genes (the identifiers I select this time is the Entrez ID) 
+* Upload to your history the list of ranked genes (the identifiers I select this time is the Entrez ID) 
       > Don't forget to select Tabular as Type of file  
       > https://usegalaxy.org/datasets/bbd44e69cb8906b5a88abd1e79013e18/display?to_ext=tabular  
   
 
-    * Upload the gene set, in this case, we will import the **MSigDB - All gene Sets with Entrez Gene ID**
+* Upload the gene set, in this case, we will import the **MSigDB - All gene Sets with Entrez Gene ID**
       > Don't forget to select Tabular as Type of file  
       > https://usegalaxy.org/datasets/bbd44e69cb8906b55590ea31a85fc760/display?to_ext=tabular  
   
   
-    * Go the GALAXY and in the tools menu look for `fgsea` (just write the name on the search bar)  
-    * Then, select the following options:  
+* Go the GALAXY and in the tools menu look for `fgsea` (just write the name on the search bar)  
+* Then, select the following options:  
         * Ranked Genes --> Select DE_Entrez_final  
         * FIle has header --> **Yes**  
         * Gene Sets --> msigdb.v7.5.1.entrez.gmt  
