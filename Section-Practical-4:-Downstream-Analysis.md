@@ -139,11 +139,11 @@ To find out about the biology of our top modulated genes, we will use the webtoo
 Additional to retrieving Gene Ontology information, we can also reconstruct the pathways affected by our treatment. To do so, we can use de webtool **DAVID**  
   
 * Go to https://david.ncifcrf.gov/tools.jsp
-  * On the upload menu (left side):
-        * **Step 1: Enter Gene List** --> Paste all Ensembl ID from downregulated genes  
-        * **Step 2: Select Identifier** --> ENSEMBL_GENE_ID  
-        * **Step 3: List Type** --> Gene List
-        * **Step 4: Submit List** --> Click on Submit List
+  * On the upload menu (left side):  
+    * **Step 1: Enter Gene List** --> Paste all Ensembl ID from downregulated genes  
+    * **Step 2: Select Identifier** --> ENSEMBL_GENE_ID  
+    * **Step 3: List Type** --> Gene List  
+    * **Step 4: Submit List** --> Click on Submit List
 
   * If everything runs OK, another window titled "Analysis Wizard" 
        * Click on functional Annotation Tool  
@@ -160,7 +160,8 @@ Additional to retrieving Gene Ontology information, we can also reconstruct the 
   
 
 > Do the GO and the pathways analysis makes sense with the biology??  
-  
+> Now, you can try to use as background a gene list including only the ones expressed in your sample  
+
 
   
 ## Gene Set Enrichment Analysis   
