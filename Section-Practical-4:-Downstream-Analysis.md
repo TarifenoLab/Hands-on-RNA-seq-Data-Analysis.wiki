@@ -160,7 +160,7 @@ Additional to retrieving Gene Ontology information, we can also reconstruct the 
   
 
 > Do the GO and the pathways analysis makes sense with the biology??  
-> Now, you can try to use as background a gene list including only the ones expressed in your sample  
+> Now, you can try to use as background a gene list including only the ones expressed in your sample  (download the background gene set here https://usegalaxy.org/datasets/bbd44e69cb8906b5033da1915c8841a6/display?to_ext=tabular)
 
 
   
